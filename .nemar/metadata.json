@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Shin et al. 2017 (Experiment B) — Open Access Dataset for EEG+NIRS Single-Trial Classification",
-  "description": "This dataset contains EEG recordings (30 channels, with EOG) from 29 healthy participants performing a mental arithmetic task (serial subtraction) versus a resting baseline. It is Experiment B of an open-access hybrid brain-computer interface resource that also includes simultaneous NIRS recordings. Data were collected over multiple sessions, preprocessed, and converted to BIDS using MOABB, to support single-trial classification and hybrid BCI research.",
-  "methods_description": "EEG was recorded with BrainAmp amplifiers and active electrodes in a 10-5 montage (30 channels plus EOG), initially at 1000 Hz and downsampled to 200 Hz. Each session included a 1-min pre-rest, 20 trials (2 s visual instruction, 10 s task, 15-17 s rest), and a 1-min post-rest. Preprocessing comprised common average reference, 0.5-50 Hz Chebyshev type II bandpass filtering, and ICA-based EOG rejection. Classification used CSP log-variance features with shrinkage LDA and 10x5-fold cross-validation.",
+  "description": "An open-access dataset for hybrid brain-computer interface research combining simultaneous EEG and near-infrared spectroscopy (NIRS) recordings. This portion (Experiment B) contains data from 29 healthy participants performing mental arithmetic (serial subtraction) versus rest across multiple sessions. It supports single-trial classification and evaluation of hybrid EEG+NIRS approaches.",
+  "methods_description": "30-channel EEG was recorded with BrainAmp active electrodes (1000 Hz, downsampled to 200 Hz) together with NIRScout continuous-wave fNIRS (760 and 850 nm; 14 sources, 16 detectors). Each session comprised 20 trials with a 2 s visual instruction, 10 s task and 15-17 s rest. EEG was preprocessed with common average reference, 0.5-50 Hz bandpass filtering and ICA-based EOG rejection.",
   "license": "GPL-3.0",
   "dataset_type": "derivative",
   "authors": {
@@ -20,26 +20,22 @@
       "term": "EEG"
     },
     {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "term": "near-infrared spectroscopy"
     },
     {
       "term": "Brain-Computer Interfaces",
       "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
-    },
-    {
-      "term": "near-infrared spectroscopy"
-    },
-    {
-      "term": "mental arithmetic"
     },
     {
       "term": "hybrid BCI"
     },
     {
-      "term": "single-trial classification"
+      "term": "mental arithmetic"
+    },
+    {
+      "term": "motor imagery"
     }
   ],
   "related_identifiers": [
@@ -97,19 +93,22 @@
   "resource_type_general": "Dataset",
   "resource_type_specific": "EEG Dataset",
   "modalities": [
-    "eeg"
+    "eeg",
+    "nirs"
   ],
   "sizes": [
-    "6.62 GB (204 files)"
+    "7.94 GB (407 files)"
   ],
   "formats": [
     ".bdf",
     ".json",
     ".mat",
     ".md",
+    ".py",
+    ".snirf",
     ".tsv",
     ".yaml",
     ".yml"
   ],
-  "source_hash": "bd03e30e852e8e9b70ebc228018e51d6427eaeeab2ae1eb0dca8f38e9b2bf564"
+  "source_hash": "92ba2d297038e61fa8627a2773262c9f457ccaecd0e11311b56c20d567d09498"
 }
