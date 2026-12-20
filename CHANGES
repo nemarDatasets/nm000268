@@ -1,3 +1,8 @@
+1.2.0 2026-12-20
+  - Rebuilt BIDS recordings in lossless IEEE-754 float32 BrainVision (.vhdr/.vmrk/.eeg) format using MOABB develop (commit 11005f45): Rebuilt all 174 EEG sessions (motor imagery and mental arithmetic) across 29 subjects in lossless float32 BrainVision format while preserving all nirs/ recordings.
+  - Archived prior v1.1.0 `*_scans.tsv` tables unchanged under `sourcedata/scans-1.1.0/`.
+  - Preserved `sourcedata/`, `Name`, `DatasetDOI`, `License`, `Authors`, `ReferencesAndLinks`, and existing `participants.tsv` entries.
+
 1.1.0 2026-11-24
 
   - Add fNIRS modality recordings and complete submission metadata
