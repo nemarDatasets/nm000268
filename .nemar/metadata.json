@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Shin et al. 2017 (Experiment B) — Open Access Dataset for EEG+NIRS Single-Trial Classification",
-  "description": "An open-access dataset for hybrid brain-computer interface research combining simultaneous EEG and near-infrared spectroscopy (NIRS) recordings. This portion (Experiment B) contains data from 29 healthy participants performing mental arithmetic (serial subtraction) versus rest across multiple sessions. It supports single-trial classification and evaluation of hybrid EEG+NIRS approaches.",
-  "methods_description": "30-channel EEG was recorded with BrainAmp active electrodes (1000 Hz, downsampled to 200 Hz) together with NIRScout continuous-wave fNIRS (760 and 850 nm; 14 sources, 16 detectors). Each session comprised 20 trials with a 2 s visual instruction, 10 s task and 15-17 s rest. EEG was preprocessed with common average reference, 0.5-50 Hz bandpass filtering and ICA-based EOG rejection.",
+  "description": "An open-access dataset for hybrid brain-computer interface research combining simultaneous EEG and near-infrared spectroscopy (NIRS) recordings. This portion (Experiment B) contains mental arithmetic (serial subtraction) versus resting-state trials from 29 healthy participants across multiple sessions. It supports single-trial classification and hybrid EEG+NIRS analyses.",
+  "methods_description": "EEG was recorded with BrainAmp amplifiers using 30 active electrodes (10-5 montage) plus EOG, originally at 1000 Hz and downsampled to 200 Hz. Preprocessing comprised common average reference, 0.5-50 Hz Chebyshev type II bandpass, and ICA-based EOG rejection. NIRS was recorded with a NIRScout continuous-wave system (760 and 850 nm; 14 sources, 16 detectors, 36 channels). Each session had a 1 min pre-rest, 20 trials (2 s instruction, 10 s task, 15-17 s rest), and a 1 min post-rest.",
   "license": "GPL-3.0",
   "dataset_type": "derivative",
   "authors": {
@@ -25,7 +25,6 @@
     {
       "term": "Brain-Computer Interfaces",
       "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
     },
     {
@@ -35,7 +34,7 @@
       "term": "mental arithmetic"
     },
     {
-      "term": "motor imagery"
+      "term": "single-trial classification"
     }
   ],
   "related_identifiers": [
@@ -85,6 +84,9 @@
       "funder_name": "Brain Korea 21 PLUS Program"
     },
     {
+      "funder_name": "Korea University"
+    },
+    {
       "funder_name": "BMBF",
       "award_number": "01GQ0850",
       "award_title": "Bernstein Focus: Neurotechnology"
@@ -97,18 +99,20 @@
     "nirs"
   ],
   "sizes": [
-    "7.94 GB (407 files)"
+    "10.28 GB (755 files)"
   ],
   "formats": [
-    ".bdf",
+    ".eeg",
     ".json",
     ".mat",
     ".md",
     ".py",
     ".snirf",
     ".tsv",
+    ".vhdr",
+    ".vmrk",
     ".yaml",
     ".yml"
   ],
-  "source_hash": "92ba2d297038e61fa8627a2773262c9f457ccaecd0e11311b56c20d567d09498"
+  "source_hash": "5729fdc835515dac96d9c3f3dc712994694f084636a676a0916c8f38cc980d30"
 }
